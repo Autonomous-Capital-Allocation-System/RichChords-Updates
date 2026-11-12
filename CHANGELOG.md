@@ -1,5 +1,9 @@
 # RichChords release notes
 
+## 1.1.0 (2026-11-12)
+
+New VOX mode for vocals: richer vocals without blurring the words (small detune, gentle doubler chorus, short low-shimmer tail with a 40 ms pre-delay, softer Glow, the effect kept behind the singer, and a de-esser on the effect). The logo turns into RICH VOX while VOX is on. Pad, Lead and Pluck sound exactly as in 1.0.0; older projects open unchanged. Updated user guide.
+
 ## 1.0.0 (2026-10-18)
 
 First full release. Code-signed installers (Windows Authenticode; macOS Developer ID + notarized), updates that download and install from inside the plug-in, a hardened editor and a new 1.0 user guide. Still free: no license, no activation, no telemetry.
