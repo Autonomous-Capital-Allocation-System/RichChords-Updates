@@ -1,9 +1,9 @@
 {
     "schemaVersion": 1,
     "product": "RichChords",
-    "latestVersion": "1.1.0",
+    "latestVersion": "1.2.0",
     "minimumSupportedVersion": "0.1.0",
-    "releaseNotes": "RichChords 1.1.0 adds VOX mode for richer vocals (the logo turns into RICH VOX). Code-signed installers, in-plugin updates, still free.",
+    "releaseNotes": "RichChords 1.2.0 adds Founders pass support with a gold look for ACAS Founders. Code-signed installers, in-plugin updates, still free.",
     "releaseNotesUrl": "https://github.com/Autonomous-Capital-Allocation-System/RichChords-Updates/blob/main/CHANGELOG.md",
-    "downloadPageUrl": "https://github.com/Autonomous-Capital-Allocation-System/RichChords-Updates/releases/tag/v1.1.0"
+    "downloadPageUrl": "https://github.com/Autonomous-Capital-Allocation-System/RichChords-Updates/releases/tag/v1.2.0"
 }

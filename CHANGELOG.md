@@ -1,5 +1,9 @@
 # RichChords release notes
 
+## 1.2.0 (2026-12-12)
+
+Founders pass support: ACAS Founders can load their pass from the new **Founders pass...** item in the footer (checked on your computer, nothing is sent anywhere). Founders get a gold FOUNDER chip that opens the Founders lounge, and a **GOLD** switch for a gold look, saved with the project. Sound, parameters and automation are unchanged. Something is hidden in this version: get rich, then knock. Also: a new instance opens at the default window size, and Mac footer labels are steadier. Updated user guide.
+
 ## 1.1.0 (2026-11-12)
 
 New VOX mode for vocals: richer vocals without blurring the words (small detune, gentle doubler chorus, short low-shimmer tail with a 40 ms pre-delay, softer Glow, the effect kept behind the singer, and a de-esser on the effect). The logo turns into RICH VOX while VOX is on. Pad, Lead and Pluck sound exactly as in 1.0.0; older projects open unchanged. Updated user guide.
